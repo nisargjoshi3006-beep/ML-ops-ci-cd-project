@@ -1,3 +1,5 @@
+# .yml file gives instructions to github on how to run the file
+# yml = aint markup language
 
 name: ML CI Pipeline
 
